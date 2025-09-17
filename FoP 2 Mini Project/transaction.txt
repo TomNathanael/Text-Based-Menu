@@ -1,0 +1,21 @@
+Americano, $2.99, Cash
+Americano, $2.99, Visa Card
+Americano, $2.99, Cash
+Macchiato, $4.49, Cash
+Americano, $2.99, Cash
+Cappuccino, $3.49, Cash
+Americano, $3.0, Cash
+Cappuccino, $3.5, Cash
+Cappuccino, $3.5, Cash
+Espresso, $3.95, Cash
+Americano, $3.25, Cash
+Cappuccino, $3.55, Cash
+Latte, $2.65, Cash
+Espresso, $3.95, Cash
+Espresso, $3.95, Cash
+Macchiato, $4.55, Cash
+Macchiato, $4.55, Cash
+Americano, $3.25, Cash
+Cappuccino, $3.55, Visa Card
+Espresso, $3.95, Cash
+Espresso, $3.95, Cash
